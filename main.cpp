@@ -34,18 +34,32 @@ void pick_max() {
     (void)m;
 }
 
+void xor_checksum() {
+    int values[4] = {12, 7, 25, 40};
+    int checksum = 0;
+    for (int i = 0; i < 4; ++i) checksum ^= values[i];
+    (void)checksum;
+}
+
+void merge_text() {
+    std::string a = "quiet";
+    std::string b = "stone";
+    std::string joined = a + "_" + b;
+    (void)joined;
+}
+
 extern "C" int calm_quartz();
-extern "C" void frost_grove();
-extern "C" void still_maple();
-extern "C" void swift_spruce();
+extern "C" void serene_signal();
+extern "C" void cobalt_compass();
 
 int main() {
     count_vowels();
     shift_right();
     divisor_count();
     pick_max();
-    frost_grove();
-    still_maple();
-    swift_spruce();
+    xor_checksum();
+    merge_text();
+    serene_signal();
+    cobalt_compass();
     return calm_quartz();
 }
